@@ -1,0 +1,14 @@
+ShopAssist Store — Shipping Policy
+
+1. Shipping Charges
+- Free standard shipping on all orders above INR 999.
+- Orders below INR 999 carry a flat shipping fee of INR 79.
+
+2. Dispatch & Delivery Timelines
+- Orders placed before 2:00 PM IST on business days are dispatched the same day.
+- Metro cities (Delhi NCR, Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Kolkata): 2 to 4 business days.
+- Rest of India: 4 to 7 business days.
+
+3. Order Tracking
+- Once dispatched, a tracking number and courier partner name are assigned to your order.
+- You can check your live order status anytime by providing your Order ID in chat.

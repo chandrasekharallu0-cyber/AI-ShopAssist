@@ -1,0 +1,142 @@
+[
+  {
+    "orderId": "ORD-2024-001",
+    "customerEmail": "customer1@demo.com",
+    "status": "shipped",
+    "paymentStatus": "paid",
+    "trackingNumber": "DLV-88492011",
+    "courier": "Delhivery",
+    "estimatedDeliveryOffsetDays": 2,
+    "shippingAddress": { "line1": "42 Indiranagar 100ft Rd", "city": "Bengaluru", "state": "Karnataka", "pincode": "560038", "country": "India" },
+    "items": [
+      { "sku": "AUD-WLH-001", "name": "SoundCore Pulse Wireless Headphones", "quantity": 1, "price": 3999 }
+    ],
+    "total": 3999
+  },
+  {
+    "orderId": "ORD-2024-002",
+    "customerEmail": "customer1@demo.com",
+    "status": "out_for_delivery",
+    "paymentStatus": "paid",
+    "trackingNumber": "BD-77319044",
+    "courier": "BlueDart",
+    "estimatedDeliveryOffsetDays": 0,
+    "shippingAddress": { "line1": "42 Indiranagar 100ft Rd", "city": "Bengaluru", "state": "Karnataka", "pincode": "560038", "country": "India" },
+    "items": [
+      { "sku": "ACC-PBK-009", "name": "VoltMax 20000mAh PD Power Bank", "quantity": 1, "price": 2799 },
+      { "sku": "ACC-CBL-012", "name": "DuraBraid 100W USB-C to USB-C Cable (2m)", "quantity": 1, "price": 599 }
+    ],
+    "total": 3398
+  },
+  {
+    "orderId": "ORD-2024-003",
+    "customerEmail": "customer1@demo.com",
+    "status": "delivered",
+    "paymentStatus": "paid",
+    "trackingNumber": "XB-55102933",
+    "courier": "Xpressbees",
+    "deliveredOffsetDays": -5,
+    "shippingAddress": { "line1": "42 Indiranagar 100ft Rd", "city": "Bengaluru", "state": "Karnataka", "pincode": "560038", "country": "India" },
+    "items": [
+      { "sku": "HOM-STD-016", "name": "AeroLift Aluminum Laptop Stand", "quantity": 1, "price": 1499 }
+    ],
+    "total": 1499
+  },
+  {
+    "orderId": "ORD-2024-004",
+    "customerEmail": "customer1@demo.com",
+    "status": "processing",
+    "paymentStatus": "paid",
+    "trackingNumber": null,
+    "courier": null,
+    "estimatedDeliveryOffsetDays": 4,
+    "shippingAddress": { "line1": "42 Indiranagar 100ft Rd", "city": "Bengaluru", "state": "Karnataka", "pincode": "560038", "country": "India" },
+    "items": [
+      { "sku": "HOM-KBD-013", "name": "KeyCraft Pro Mechanical Keyboard", "quantity": 1, "price": 5499 }
+    ],
+    "total": 5499
+  },
+  {
+    "orderId": "ORD-2024-005",
+    "customerEmail": "customer1@demo.com",
+    "status": "pending",
+    "paymentStatus": "pending",
+    "trackingNumber": null,
+    "courier": null,
+    "estimatedDeliveryOffsetDays": 6,
+    "shippingAddress": { "line1": "42 Indiranagar 100ft Rd", "city": "Bengaluru", "state": "Karnataka", "pincode": "560038", "country": "India" },
+    "items": [
+      { "sku": "SMH-PLG-018", "name": "WattWise 16A Smart Plug with Energy Monitor", "quantity": 1, "price": 899 }
+    ],
+    "total": 899
+  },
+  {
+    "orderId": "ORD-2024-006",
+    "customerEmail": "customer1@demo.com",
+    "status": "cancelled",
+    "paymentStatus": "refunded",
+    "trackingNumber": null,
+    "courier": null,
+    "shippingAddress": { "line1": "42 Indiranagar 100ft Rd", "city": "Bengaluru", "state": "Karnataka", "pincode": "560038", "country": "India" },
+    "items": [
+      { "sku": "AUD-TWS-002", "name": "AuraPods Pro True Wireless Earbuds", "quantity": 1, "price": 2499 }
+    ],
+    "total": 2499
+  },
+  {
+    "orderId": "ORD-2024-007",
+    "customerEmail": "customer2@demo.com",
+    "status": "shipped",
+    "paymentStatus": "paid",
+    "trackingNumber": "BD-99201455",
+    "courier": "BlueDart",
+    "estimatedDeliveryOffsetDays": 3,
+    "shippingAddress": { "line1": "18 Bandra West, Pali Hill", "city": "Mumbai", "state": "Maharashtra", "pincode": "400050", "country": "India" },
+    "items": [
+      { "sku": "WRB-SMW-005", "name": "FitPulse Active Smartwatch", "quantity": 1, "price": 4999 }
+    ],
+    "total": 4999
+  },
+  {
+    "orderId": "ORD-2024-008",
+    "customerEmail": "customer2@demo.com",
+    "status": "confirmed",
+    "paymentStatus": "paid",
+    "trackingNumber": null,
+    "courier": null,
+    "estimatedDeliveryOffsetDays": 5,
+    "shippingAddress": { "line1": "18 Bandra West, Pali Hill", "city": "Mumbai", "state": "Maharashtra", "pincode": "400050", "country": "India" },
+    "items": [
+      { "sku": "SMH-CAM-019", "name": "SafeView 2K Indoor Security Camera", "quantity": 1, "price": 2399 }
+    ],
+    "total": 2399
+  },
+  {
+    "orderId": "ORD-2024-009",
+    "customerEmail": "customer2@demo.com",
+    "status": "returned",
+    "paymentStatus": "refunded",
+    "trackingNumber": "DLV-44210088",
+    "courier": "Delhivery",
+    "deliveredOffsetDays": -12,
+    "shippingAddress": { "line1": "18 Bandra West, Pali Hill", "city": "Mumbai", "state": "Maharashtra", "pincode": "400050", "country": "India" },
+    "items": [
+      { "sku": "HOM-MSE-014", "name": "ErgoGlide Vertical Wireless Mouse", "quantity": 1, "price": 1899 }
+    ],
+    "total": 1899
+  },
+  {
+    "orderId": "ORD-2024-010",
+    "customerEmail": "customer2@demo.com",
+    "status": "delivered",
+    "paymentStatus": "paid",
+    "trackingNumber": "XB-11223344",
+    "courier": "Xpressbees",
+    "deliveredOffsetDays": -3,
+    "shippingAddress": { "line1": "18 Bandra West, Pali Hill", "city": "Mumbai", "state": "Maharashtra", "pincode": "400050", "country": "India" },
+    "items": [
+      { "sku": "AUD-SPK-003", "name": "BoomBox Mini Portable Bluetooth Speaker", "quantity": 1, "price": 2999 }
+    ],
+    "total": 2999
+  }
+]
